@@ -1,20 +1,21 @@
-HR Analytics & Employee Retention Dashboard 📊
+# HR Analytics & Employee Retention Dashboard 📊
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project is an end-to-end data analytics solution designed to identify the root causes of employee attrition. By combining Python for data processing and Excel for dynamic visualization, this dashboard provides HR executives with actionable insights into workforce turnover, job satisfaction, and demographic trends.
 
-🛠️ Tools & Technologies Used
+## 🛠️ Tools & Technologies Used
 
 Python (Pandas, Jupyter Notebook): Used for Exploratory Data Analysis (EDA), data cleaning, dropping zero-variance columns, and feature engineering (creating binary target variables).
 
 Microsoft Excel (Power Query, Pivot Tables): Used to connect to the cleaned CSV, build the mathematical calculation engine, and construct the interactive dashboard.
 
-📈 Dashboard Preview
+## 📈 Dashboard Preview
 
-(Note to self: Drag and drop your final dashboard screenshot here!)
+<img width="1886" height="698" alt="DASHBOARD" src="https://github.com/user-attachments/assets/ab485b74-eedc-4339-b45e-3bc6418b9da6" />
 
-💡 Key Insights Generated
+
+## 💡 Key Insights Generated
 
 Departmental Risk: Analyzed attrition rates across departments to identify areas with broken team cultures versus high-volume turnover.
 
@@ -22,7 +23,7 @@ Role-Specific Turnover: Quantified exact headcount losses by Job Role to assist 
 
 Satisfaction Correlation: Mapped the direct relationship between low Job Satisfaction scores and employee walk-outs.
 
-⚙️ The Analytics Pipeline
+## ⚙️ The Analytics Pipeline
 
 Raw Data: Sourced from the IBM HR Analytics Employee Attrition dataset.
 
@@ -32,7 +33,7 @@ Data Modeling (Power Query): Loaded the cleaned CSV into Excel via Power Query t
 
 Data Visualization (Excel): Built a 3-tab architecture (Raw Data, Calculations, Dashboard) using Pivot Tables, Slicers, and optimized charting techniques (removing gridlines, hiding axes, utilizing data labels).
 
-📂 Repository Contents
+## 📂 Repository Contents
 
 HR_Attrition_Analysis.ipynb - The Jupyter Notebook containing all Python code for data prep.
 
